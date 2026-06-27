@@ -71,3 +71,12 @@ Dreamhack to Lab server is running
 
 이 프로젝트의 모든 공격 실습은 로컬 환경 또는 합법적인 실습 환경에서만 진행합니다.
 실제 서비스나 타인의 서버를 대상으로 공격을 시도하지 않습니다.
+
+## Database Setup
+
+This project uses SQLite for local security labs.
+
+Database schema:
+
+```text
+app/backend/src/db/schema.sql

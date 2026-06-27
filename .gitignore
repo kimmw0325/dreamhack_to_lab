@@ -3,3 +3,6 @@ node_modules/
 data/*.db
 .DS_Store
 uploads/
+# Backend runtime files
+app/backend/data/*.db
+app/backend/data/*.db-*
